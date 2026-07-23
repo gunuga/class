@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Website Kelas TKJ </title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0; padding: 0;
+            background: #f4f4f4;
+        }
+        #login {
+            text-align: center;
+            margin-top: 150px;
+        }
+        #website {
+            display: none;
+        }
+        header {
+            background: #4CAF50;
+            color: white;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        header img {
+            height: 60px;
+            margin-right: 15px;
+        }
+        nav {
+            background: #333;
+            overflow: hidden;
+        }
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background: #575757;
+        }
+        section {
+            background: white;
+            margin: 20px auto;
+            padding: 20px;
+            max-width: 1000px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+        h2 {
+            color: #333;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+        .gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+        }
+        button {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background: #45a049;
+        }
+        input {
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #333;
+            color: white;
+        }
+        footer a {
+            color: #4CAF50;
+            text-decoration: none;
+        }
+    </style>
+    <script>
+        function login() {
+            const password = document.getElementById("password").value;
+            const pesan = document.getElementById("pesan");
+            const website = document.getElementById("website");
+            const loginBox = document.getElementById("login");
+
+            const correctPassword = "1234";
+
+            if (password === correctPassword) {
+                loginBox.style.display = "none";
+                website.style.display = "block";
+            } else {
+                pesan.textContent = "Password salah!";
+                pesan.style.color = "red";
+            }
+        }
+    </script>
+</head>
+<body>
+    <!-- Halaman Login -->
+    <div id="login">
+        <h1>Website Kelas bersama</h1>
+        <input type="password" id="password" placeholder="Masukkan Password">
+        <button onclick="login()">Masuk</button>
+        <p id="pesan"></p>
+    </div>
+
+    <!-- Isi Website -->
+    <div id="website">
+        <header>
+            <!-- Logo sekolah -->
+            <img src="unnamed-removebg-preview.png" alt="Logo Sekolah" width="3000" height="3000">
+            <h1>
+        </header>
+
+        <!-- Navigasi Menu -->
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#galeri">Galeri Foto</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+
+        <section id="home">
+            <h2>Selamat Datang</h2>
+            <p>Website ini berisi foto-foto kenangan kelas dan informasi penting untuk kita semua.</p>
+        </section>
+
+        <section id="galeri">
+            <h2>Galeri Foto</h2>
+            <div class="gallery">
+                <!-- Ganti src dengan foto-foto kelas -->
+                <img src="aad88b8f-2657-42cb-9907-d97f66573798.jpg" alt="Foto 1">
+                <img src="2f92ea47-9c5d-4c22-9214-fb184f9b7581.jpg" alt="Foto 2">
+                <img src="b1a4b2d8-246c-432a-99bd-cc99290a6837.jpg" alt="Foto 3">
+                <img src="c4ecfe58-85d8-4893-82f3-12983aa69d62.jpg" alt="Foto 4">
+                <img src="53bfd5d4-5ff6-4bb5-a95e-86149a0f4418.jpg" alt="Foto 5">
+                <img src="foto6.jpg" alt="Foto 6">
+                <img src="foto7.jpg" alt="Foto 7">
+                <img src="foto8.jpg" alt="Foto 8">
+            </div>
+        </section>
+        </section>
+
+            <p>Ikuti Instagram kelas kami: 
+               <a href="https://instagram.com/kelasXII" target="_blank">@tekajeeatu</a>
+            </p>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Website Kelas XII</p>
+        </footer>
+    </div>
+</body>
+</html>
